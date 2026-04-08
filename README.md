@@ -1,0 +1,1 @@
+This project is my first attempt at creating a responsive website using Bootstrap. It was developed as part of our First Year, Second Semester project to demonstrate fundamental knowledge of layout design, styling, and Bootstrap components.
